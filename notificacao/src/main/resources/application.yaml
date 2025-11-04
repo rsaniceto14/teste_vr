@@ -1,0 +1,15 @@
+spring:
+  rabbitmq:
+    host: jaragua-01.lmq.cloudamqp.com
+    username: bjnuffmq
+    password: gj-YQIiEXyfxQxjsZtiYDKeXIT8ppUq7
+    virtual-host: bjnuffmq
+    port: 5672
+
+app:
+  fila:
+    entrada: fila.notificacao.entrada.raphael
+    status: fila.notificacao.status.raphael
+
+server:
+  port: 8080
